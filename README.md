@@ -1,6 +1,14 @@
 # ScholarBridge website
 
-- `index.html` is the page.
+- Pages, each a folder with its own `index.html`:
+  - `/` home: hero, destinations, how it works, links to the other pages
+  - `/scholarships/` open scholarships, drawn by `opportunities.js` from `opportunities.json`
+  - `/services/` services and prices
+  - `/about/` about me and our promise
+  - `/free-check/` the free-check form
+  - `/privacy/` privacy and contact
+- `assets/site.css` is the shared look; `assets/site.js` is the shared script: menu, English/Amharic (its `AM` list holds every Amharic sentence) and the form.
+- To change the scholarship list, edit `opportunities.json` only. Closed scholarships hide by themselves.
 - `config.js` holds the form settings.
 - `api/submit.js` emails each free-check request, with the student's CV if they attached one, to the ScholarBridge inbox. It sends from your own mailbox (Namecheap Private Email), so no form service is needed.
 
