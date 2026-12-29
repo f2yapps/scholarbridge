@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "items": [
   {
    "id": "cambridge-mastercard",
@@ -14,7 +14,7 @@
      "A bachelor's degree that meets the course rules",
      "A commitment to climate and sustainability work"
     ],
-    "pays": "Tuition, living costs, travel and visa costs",
+    "pays": "Course fee, monthly living allowance, return flight and a laptop",
     "note": "6 January is for some courses only; others have closed. Check the funding deadline of your course. You can apply before you have an IELTS result."
    },
    "am": {
@@ -26,7 +26,7 @@
      "የትምህርት ክፍሉን መስፈርት የሚያሟላ የመጀመሪያ ዲግሪ",
      "ለአየር ንብረት እና ለዘላቂነት ሥራ ቁርጠኝነት"
     ],
-    "pays": "የትምህርት ክፍያ፣ የመኖሪያ፣ የጉዞ እና የቪዛ ወጪ",
+    "pays": "የትምህርት ክፍያ፣ ወርሃዊ የመኖሪያ ገንዘብ፣ የደርሶ መልስ በረራ እና ላፕቶፕ",
     "note": "January 6 ለአንዳንድ ትምህርቶች ብቻ ነው፤ ሌሎቹ ተዘግተዋል። የመረጣችሁትን ትምህርት የገንዘብ ድጋፍ ቀን አረጋግጡ። የIELTS ውጤት ከመምጣቱ በፊት ማመልከት ይቻላል።"
    }
   },
@@ -120,22 +120,24 @@
    "closes": "2027-01-15",
    "url": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships",
    "en": {
-    "name": "Uppsala University Global Scholarship",
+    "name": "Uppsala University Global and Anders Wall Scholarships",
     "place": "Sweden",
     "level": "Master's",
     "who": [
-     "Citizens of countries outside the EU, EEA and Switzerland",
+     "Global: citizens of countries outside the EU, EEA and Switzerland",
+     "Anders Wall: citizens of African countries only",
      "Uppsala must be your first choice"
     ],
     "pays": "Tuition only",
     "note": "Two steps: apply to the university by 15 January, then for the scholarship from 16 January to 1 February. You must pay your own living costs. About 2% of applicants win."
    },
    "am": {
-    "name": "የኡፕሳላ ዩኒቨርሲቲ ግሎባል ስኮላርሺፕ",
+    "name": "የኡፕሳላ ዩኒቨርሲቲ ግሎባል እና አንደርስ ዎል ስኮላርሺፖች",
     "place": "ስዊድን",
     "level": "ማስተርስ",
     "who": [
-     "ከEU፣ ከEEA እና ከስዊዘርላንድ ውጭ ያሉ አገሮች ዜጎች",
+     "ግሎባል፦ ከEU፣ ከEEA እና ከስዊዘርላንድ ውጭ ያሉ አገሮች ዜጎች",
+     "አንደርስ ዎል፦ የአፍሪካ አገሮች ዜጎች ብቻ",
      "ኡፕሳላ የመጀመሪያ ምርጫችሁ መሆን አለበት"
     ],
     "pays": "የትምህርት ክፍያ ብቻ",
@@ -185,8 +187,8 @@
      "A bachelor's degree for a master's, a master's degree for a PhD",
      "Recommendation letters by 12 February"
     ],
-    "pays": "Tuition and a monthly stipend that differs by department",
-    "note": "Choose the KAIST scholarship inside the admission form. Apply to one department only."
+    "pays": "Full tuition, health insurance and a monthly stipend that depends on research work",
+    "note": "Choose the KAIST scholarship inside the admission form. If you finished a degree in Ethiopia taught in English, you can ask to skip the English test with a certificate from your university."
    },
    "am": {
     "name": "የKAIST ስኮላርሺፕ",
@@ -197,8 +199,8 @@
      "ለማስተርስ የመጀመሪያ ዲግሪ፣ ለፒኤችዲ የማስተርስ ዲግሪ",
      "የድጋፍ ደብዳቤዎች እስከ February 12"
     ],
-    "pays": "የትምህርት ክፍያ እና እንደ ትምህርት ክፍሉ የሚለያይ ወርሃዊ ክፍያ",
-    "note": "በማመልከቻ ቅጹ ውስጥ የKAIST ስኮላርሺፕን ምረጡ። ለአንድ ትምህርት ክፍል ብቻ አመልክቱ።"
+    "pays": "ሙሉ የትምህርት ክፍያ፣ የጤና ኢንሹራንስ እና በምርምር ሥራ ላይ የሚመሠረት ወርሃዊ ክፍያ",
+    "note": "በማመልከቻ ቅጹ ውስጥ የKAIST ስኮላርሺፕን ምረጡ። በኢትዮጵያ በእንግሊዝኛ የተሰጠ ዲግሪ ካጠናቀቃችሁ፣ ከዩኒቨርሲቲያችሁ ማስረጃ በማቅረብ ያለ እንግሊዝኛ ፈተና ለማመልከት መጠየቅ ትችላላችሁ።"
    }
   },
   {
