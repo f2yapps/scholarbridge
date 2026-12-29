@@ -2,6 +2,62 @@
  "updated": "2026-12-28",
  "items": [
   {
+   "id": "cambridge-mastercard",
+   "closes": "2027-01-06",
+   "url": "https://www.mastercardfoundation.fund.cam.ac.uk/apply/how-apply",
+   "en": {
+    "name": "Mastercard Foundation Scholars at Cambridge",
+    "place": "United Kingdom",
+    "level": "Master's",
+    "who": [
+     "From, and living in, an African country",
+     "A bachelor's degree that meets the course rules",
+     "A commitment to climate and sustainability work"
+    ],
+    "pays": "Tuition, living costs, travel and visa costs",
+    "note": "6 January is for some courses only; others have closed. Check the funding deadline of your course. You can apply before you have an IELTS result."
+   },
+   "am": {
+    "name": "የማስተርካርድ ፋውንዴሽን ስኮላርሺፕ በካምብሪጅ",
+    "place": "እንግሊዝ",
+    "level": "ማስተርስ",
+    "who": [
+     "የአፍሪካ አገር ዜጋ እና ነዋሪ",
+     "የትምህርት ክፍሉን መስፈርት የሚያሟላ የመጀመሪያ ዲግሪ",
+     "ለአየር ንብረት እና ለዘላቂነት ሥራ ቁርጠኝነት"
+    ],
+    "pays": "የትምህርት ክፍያ፣ የመኖሪያ፣ የጉዞ እና የቪዛ ወጪ",
+    "note": "January 6 ለአንዳንድ ትምህርቶች ብቻ ነው፤ ሌሎቹ ተዘግተዋል። የመረጣችሁትን ትምህርት የገንዘብ ድጋፍ ቀን አረጋግጡ። የIELTS ውጤት ከመምጣቱ በፊት ማመልከት ይቻላል።"
+   }
+  },
+  {
+   "id": "gates-cambridge",
+   "closes": "2027-01-06",
+   "url": "https://www.gatescambridge.org/apply/timeline/",
+   "en": {
+    "name": "Gates Cambridge Scholarship",
+    "place": "United Kingdom",
+    "level": "Master's and PhD",
+    "who": [
+     "Citizens of any country except the UK",
+     "PhD, MLitt or a one-year full-time course at Cambridge"
+    ],
+    "pays": "The full cost of studying at Cambridge",
+    "note": "6 January is for some courses only; others have closed. All papers and references must arrive by 11:59 pm UK time."
+   },
+   "am": {
+    "name": "ጌትስ ካምብሪጅ ስኮላርሺፕ",
+    "place": "እንግሊዝ",
+    "level": "ማስተርስ እና ፒኤችዲ",
+    "who": [
+     "ከእንግሊዝ ውጭ ያሉ አገሮች ሁሉ ዜጎች",
+     "በካምብሪጅ ፒኤችዲ፣ MLitt ወይም የአንድ ዓመት የሙሉ ጊዜ ትምህርት"
+    ],
+    "pays": "በካምብሪጅ የመማር ሙሉ ወጪ",
+    "note": "January 6 ለአንዳንድ ትምህርቶች ብቻ ነው፤ ሌሎቹ ተዘግተዋል። ሁሉም ሰነዶች እና የድጋፍ ደብዳቤዎች በእንግሊዝ ሰዓት እስከ 11:59 pm መድረስ አለባቸው።"
+   }
+  },
+  {
    "id": "sweden-si",
    "closes": "2027-01-15",
    "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
@@ -31,6 +87,62 @@
    }
   },
   {
+   "id": "waves-erasmus",
+   "closes": "2027-01-15",
+   "url": "https://msc-waves.eu/fees-and-funding",
+   "en": {
+    "name": "Erasmus Mundus MSc WAVES (water)",
+    "place": "Netherlands, Italy, Slovenia",
+    "level": "Master's",
+    "who": [
+     "Any nationality",
+     "A degree and English test that meet the entry rules",
+     "Passport, transcript and CV ready"
+    ],
+    "pays": "Tuition, insurance and 1,400 euros a month for 24 months",
+    "note": "Only 18 scholarships. No application fee. A missing grading scale or an expired English test can end your application."
+   },
+   "am": {
+    "name": "ኢራስመስ ሙንዱስ MSc WAVES (ውሃ)",
+    "place": "ኔዘርላንድስ፣ ጣሊያን፣ ስሎቬኒያ",
+    "level": "ማስተርስ",
+    "who": [
+     "የማንኛውም አገር ዜጋ",
+     "መስፈርቱን የሚያሟላ ዲግሪ እና የእንግሊዝኛ ፈተና",
+     "ፓስፖርት፣ ትራንስክሪፕት እና ሲቪ"
+    ],
+    "pays": "የትምህርት ክፍያ፣ ኢንሹራንስ እና ለ24 ወራት በወር 1,400 ዩሮ",
+    "note": "18 ስኮላርሺፖች ብቻ አሉ። የማመልከቻ ክፍያ የለውም። የውጤት መለኪያ የሌለው ትራንስክሪፕት ወይም ጊዜው ያለፈበት የእንግሊዝኛ ፈተና ማመልከቻውን ውድቅ ሊያደርግ ይችላል።"
+   }
+  },
+  {
+   "id": "uppsala-global",
+   "closes": "2027-01-15",
+   "url": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships",
+   "en": {
+    "name": "Uppsala University Global Scholarship",
+    "place": "Sweden",
+    "level": "Master's",
+    "who": [
+     "Citizens of countries outside the EU, EEA and Switzerland",
+     "Uppsala must be your first choice"
+    ],
+    "pays": "Tuition only",
+    "note": "Two steps: apply to the university by 15 January, then for the scholarship from 16 January to 1 February. You must pay your own living costs. About 2% of applicants win."
+   },
+   "am": {
+    "name": "የኡፕሳላ ዩኒቨርሲቲ ግሎባል ስኮላርሺፕ",
+    "place": "ስዊድን",
+    "level": "ማስተርስ",
+    "who": [
+     "ከEU፣ ከEEA እና ከስዊዘርላንድ ውጭ ያሉ አገሮች ዜጎች",
+     "ኡፕሳላ የመጀመሪያ ምርጫችሁ መሆን አለበት"
+    ],
+    "pays": "የትምህርት ክፍያ ብቻ",
+    "note": "ሁለት ደረጃ አለው፦ ለዩኒቨርሲቲ እስከ January 15፣ ለስኮላርሺፑ ከJanuary 16 እስከ February 1። የመኖሪያ ወጪ በራሳችሁ ነው። ከአመልካቾች ወደ 2% ብቻ ያገኛሉ።"
+   }
+  },
+  {
    "id": "hungary-sh",
    "closes": "2027-02-01",
    "url": "https://apply.stipendiumhungaricum.hu/",
@@ -57,6 +169,36 @@
     ],
     "pays": "የትምህርት ክፍያ፣ ወርሃዊ ክፍያ፣ የቤት ድጋፍ እና ኢንሹራንስ",
     "note": "የሚዘጋው በሀንጋሪ ሰዓት ከቀኑ 8 ሰዓት (2 pm) ነው። በኢትዮጵያ ለትምህርት ሚኒስቴርም አመልክቱ፤ የእነሱ ቀን ሊቀድም ይችላል። ወርሃዊ ክፍያው ሙሉ ወጪ አይሸፍንም።"
+   }
+  },
+  {
+   "id": "kaist-fall-2027",
+   "opens": "2027-01-07",
+   "closes": "2027-02-05",
+   "url": "https://admission.kaist.ac.kr/intl-graduate",
+   "en": {
+    "name": "KAIST Scholarship",
+    "place": "South Korea",
+    "level": "Master's and PhD",
+    "who": [
+     "Students who are not Korean citizens",
+     "A bachelor's degree for a master's, a master's degree for a PhD",
+     "Recommendation letters by 12 February"
+    ],
+    "pays": "Tuition and a monthly stipend that differs by department",
+    "note": "Choose the KAIST scholarship inside the admission form. Apply to one department only."
+   },
+   "am": {
+    "name": "የKAIST ስኮላርሺፕ",
+    "place": "ደቡብ ኮሪያ",
+    "level": "ማስተርስ እና ፒኤችዲ",
+    "who": [
+     "የኮሪያ ዜግነት የሌላቸው ተማሪዎች",
+     "ለማስተርስ የመጀመሪያ ዲግሪ፣ ለፒኤችዲ የማስተርስ ዲግሪ",
+     "የድጋፍ ደብዳቤዎች እስከ February 12"
+    ],
+    "pays": "የትምህርት ክፍያ እና እንደ ትምህርት ክፍሉ የሚለያይ ወርሃዊ ክፍያ",
+    "note": "በማመልከቻ ቅጹ ውስጥ የKAIST ስኮላርሺፕን ምረጡ። ለአንድ ትምህርት ክፍል ብቻ አመልክቱ።"
    }
   },
   {
@@ -116,6 +258,35 @@
     ],
     "pays": "የትምህርት ክፍያ፣ የመኖሪያ ወጪ፣ የአውሮፕላን ትኬት እና ኢንሹራንስ",
     "note": "መጀመሪያ የዩኒቨርሲቲ ቅበላ ያስፈልጋል። ሁለተኛው ዙር ከMarch 29 እስከ May 21 ነው።"
+   }
+  },
+  {
+   "id": "vliruos-icp",
+   "closes": "2027-02-28",
+   "url": "https://www.vliruos.be/get-funded/calls/icp-connect-2027-2028",
+   "en": {
+    "name": "VLIR-UOS ICP Connect",
+    "place": "Belgium",
+    "level": "Master's",
+    "who": [
+     "Citizens and residents of 25 countries, Ethiopia included",
+     "35 or younger, or 45 for an advanced master's",
+     "12 listed programmes only"
+    ],
+    "pays": "Tuition and living costs, through a monthly allowance",
+    "note": "Some programmes close earlier, so check yours now. No application fee, and work experience is not required."
+   },
+   "am": {
+    "name": "VLIR-UOS ICP Connect ስኮላርሺፕ",
+    "place": "ቤልጂየም",
+    "level": "ማስተርስ",
+    "who": [
+     "ኢትዮጵያን ጨምሮ የ25 አገሮች ዜጎች እና ነዋሪዎች",
+     "ዕድሜ እስከ 35፣ ለከፍተኛ (advanced) ማስተርስ እስከ 45",
+     "ለተዘረዘሩ 12 ፕሮግራሞች ብቻ"
+    ],
+    "pays": "የትምህርት ክፍያ እና የመኖሪያ ወጪ በወርሃዊ ክፍያ",
+    "note": "አንዳንድ ፕሮግራሞች ቀደም ብለው ይዘጋሉ፤ የእናንተን አሁኑኑ አረጋግጡ። የማመልከቻ ክፍያ የለውም፤ የሥራ ልምድም ግዴታ አይደለም።"
    }
   }
  ]
