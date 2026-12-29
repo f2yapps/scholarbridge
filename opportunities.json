@@ -1,0 +1,122 @@
+{
+ "updated": "2026-12-28",
+ "items": [
+  {
+   "id": "sweden-si",
+   "closes": "2027-01-15",
+   "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+   "en": {
+    "name": "Swedish Institute Scholarship",
+    "place": "Sweden",
+    "level": "Master's",
+    "who": [
+     "Citizens of 34 countries, Ethiopia included",
+     "3,000 hours of work before February 2027, from 3 employers at most",
+     "Leadership experience"
+    ],
+    "pays": "Tuition, 12,000 kronor a month and a travel grant",
+    "note": "Two steps: apply to the university by 15 January, then for the scholarship from 8 to 24 February. The university application has a fee."
+   },
+   "am": {
+    "name": "የስዊድን ኢንስቲትዩት ስኮላርሺፕ",
+    "place": "ስዊድን",
+    "level": "ማስተርስ",
+    "who": [
+     "ኢትዮጵያን ጨምሮ የ34 አገሮች ዜጎች",
+     "ከፌብሩዋሪ 2027 በፊት፣ ቢበዛ ከ3 ቀጣሪዎች፣ የ3,000 ሰዓት የሥራ ልምድ",
+     "የአመራር ልምድ"
+    ],
+    "pays": "የትምህርት ክፍያ፣ በወር 12,000 ክሮነር እና የጉዞ ድጋፍ",
+    "note": "ሁለት ደረጃ አለው፦ ለዩኒቨርሲቲ እስከ January 15፣ ለስኮላርሺፑ ከFebruary 8 እስከ 24። የዩኒቨርሲቲ ማመልከቻው ክፍያ አለው።"
+   }
+  },
+  {
+   "id": "hungary-sh",
+   "closes": "2027-02-01",
+   "url": "https://apply.stipendiumhungaricum.hu/",
+   "en": {
+    "name": "Stipendium Hungaricum",
+    "place": "Hungary",
+    "level": "Master's and PhD",
+    "who": [
+     "Citizens of partner countries, Ethiopia included",
+     "Nomination by your own country's office",
+     "Language proof set by the university"
+    ],
+    "pays": "Tuition, a monthly stipend, housing help and insurance",
+    "note": "In Ethiopia, apply to the Ministry of Education too. Its date may be earlier. The stipend does not cover all living costs."
+   },
+   "am": {
+    "name": "ስቲፔንዲየም ሀንጋሪኩም",
+    "place": "ሀንጋሪ",
+    "level": "ማስተርስ እና ፒኤችዲ",
+    "who": [
+     "ኢትዮጵያን ጨምሮ የአጋር አገሮች ዜጎች",
+     "በአገራችሁ ተቋም መመረጥ",
+     "ዩኒቨርሲቲው የሚጠይቀው የቋንቋ ማስረጃ"
+    ],
+    "pays": "የትምህርት ክፍያ፣ ወርሃዊ ክፍያ፣ የቤት ድጋፍ እና ኢንሹራንስ",
+    "note": "በኢትዮጵያ ለትምህርት ሚኒስቴርም አመልክቱ፤ የእነሱ ቀን ሊቀድም ይችላል። ወርሃዊ ክፍያው ሙሉ ወጪ አይሸፍንም።"
+   }
+  },
+  {
+   "id": "turkiye",
+   "opens": "2027-01-10",
+   "closes": "2027-02-20",
+   "expected": true,
+   "url": "https://www.turkiyeburslari.gov.tr/calendar",
+   "en": {
+    "name": "Türkiye Scholarships",
+    "place": "Türkiye",
+    "level": "Master's and PhD",
+    "who": [
+     "Under 30 for master's, under 35 for PhD",
+     "Grade of at least 75%"
+    ],
+    "pays": "Tuition, housing, insurance, flights and a monthly stipend",
+    "note": "These are the usual yearly dates. Check the official page for 2027."
+   },
+   "am": {
+    "name": "የቱርክ መንግሥት ስኮላርሺፕ",
+    "place": "ቱርክ",
+    "level": "ማስተርስ እና ፒኤችዲ",
+    "who": [
+     "ለማስተርስ ከ30፣ ለፒኤችዲ ከ35 ዓመት በታች",
+     "ቢያንስ 75% ውጤት"
+    ],
+    "pays": "የትምህርት ክፍያ፣ ማደሪያ፣ ኢንሹራንስ፣ የአውሮፕላን ትኬት እና ወርሃዊ ክፍያ",
+    "note": "እነዚህ የተለመዱ ዓመታዊ ቀኖች ናቸው። የ2027ን ቀን በድረ ገጻቸው አረጋግጡ።"
+   }
+  },
+  {
+   "id": "worldbank-w1",
+   "opens": "2027-01-18",
+   "closes": "2027-02-26",
+   "url": "https://www.worldbank.org/en/programs/scholarships",
+   "en": {
+    "name": "Joint Japan/World Bank Scholarship",
+    "place": "Many countries",
+    "level": "Master's",
+    "who": [
+     "Citizens of listed countries, Ethiopia included",
+     "3 years of paid development work, and a paid full-time job now",
+     "Admission to a listed programme"
+    ],
+    "pays": "Tuition, living allowance, flights and insurance",
+    "note": "Win university admission first. A second window runs from 29 March to 21 May."
+   },
+   "am": {
+    "name": "የጃፓን እና የዓለም ባንክ ስኮላርሺፕ",
+    "place": "የተለያዩ አገሮች",
+    "level": "ማስተርስ",
+    "who": [
+     "ኢትዮጵያን ጨምሮ የተዘረዘሩ አገሮች ዜጎች",
+     "በልማት ሥራ የ3 ዓመት የሚከፈልበት ልምድ እና አሁን የሙሉ ጊዜ ሥራ",
+     "በተዘረዘረ ፕሮግራም መቀበል"
+    ],
+    "pays": "የትምህርት ክፍያ፣ የመኖሪያ ወጪ፣ የአውሮፕላን ትኬት እና ኢንሹራንስ",
+    "note": "መጀመሪያ የዩኒቨርሲቲ ቅበላ ያስፈልጋል። ሁለተኛው ዙር ከMarch 29 እስከ May 21 ነው።"
+   }
+  }
+ ]
+}
