@@ -6,11 +6,32 @@
   - `/services/` services and prices
   - `/about/` about me and our promise
   - `/free-check/` the free-check form
+  - `/match/` the fit check, drawn by `match.js` from the `match` rules in `opportunities.json`
   - `/privacy/` privacy and contact
 - `assets/site.css` is the shared look; `assets/site.js` is the shared script: menu, English/Amharic (its `AM` list holds every Amharic sentence) and the form.
 - To change the scholarship list, edit `opportunities.json` only. Closed scholarships hide by themselves.
 - `config.js` holds the form settings.
 - `api/submit.js` emails each free-check request, with the student's CV if they attached one, to the ScholarBridge inbox. It sends from your own mailbox (Namecheap Private Email), so no form service is needed.
+
+## The fit check (`/match/`)
+
+Students answer a few questions (passport, date of birth, level, grade, years of work, a job now) and tick the documents they have. `match.js` compares the answers with each open scholarship and shows **Good fit**, **Possible fit** or **Not a fit now**, with the reasons, the documents still to prepare, and whether to contact us. It runs in the browser: nothing is sent or saved. If the student presses **Send my results for a free check**, the free-check form opens filled in, and a short English summary of the results goes with that form to the inbox (subject: `Free check request (from fit check): …`).
+
+Each scholarship in `opportunities.json` has a `match` block. Every rule is optional; leave out what a scholarship doesn't ask for:
+
+| Rule | Example | What it checks |
+|---|---|---|
+| `levels` | `["ms", "phd"]` | Level: `ms`, `phd` or `postdoc` |
+| `country.known` | `["ethiopia"]` | Passports we know are eligible (matched by these word parts). Any other passport is shown as "check the official list". `country.not` lists word parts that must not match, e.g. `["papua"]` next to `"guinea"` |
+| `maxAge` | `{"ms": 30, "phd": 35}` | Must be under this age on the closing date. Add `"ageInclusive": true` for "35 or younger" |
+| `minGradePct` | `75` | Lowest grade, as a percentage of the highest possible grade |
+| `minWorkYears` | `3` | Years of full-time paid work (`workNote` adds an explanation) |
+| `jobNow` | `true` | Must have a paid full-time job now |
+| `ask` | `[{"id", "en", "am", "short": {"en", "am"}}]` | Yes/no questions. "No" rules the student out; add `"fail": "check"` to make it only a point to check |
+| `todo` | `[{"en", "am"}]` | Steps that don't rule anyone out, such as a nomination |
+| `docs` | `["passport", "degree", "transcript", "cv", "motivation", "english", "work", "reco", "admit"]` | The usual documents |
+
+A rule that can't be checked from the answers shows as "Check", never as a pass. A scholarship with no `match` block still appears in the fit check: its level is read from its level text, and each line of "Who can apply" is shown as a point to check, so it can only be a Possible fit until its rules are added. To add a scholarship, add it with its `match` block; closed ones hide by themselves.
 
 ## How an application reaches you
 

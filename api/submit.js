@@ -13,7 +13,7 @@ const MAX_TOTAL = 4 * 1024 * 1024;          // Vercel accepts about 4.5 MB per r
 const MAX_FILES = 3;
 const OK_TYPES = { 'application/pdf': 'pdf', 'image/jpeg': 'jpg', 'image/png': 'png' };
 const SLOTS = { cv: 'CV' };   // no passport copies: they are not needed for advice
-const FIELDS = ['name', 'email', 'phone', 'citizenship', 'level', 'destination', 'degree', 'grade', 'work', 'english', 'start', 'message', 'lang', 'website'];
+const FIELDS = ['name', 'email', 'phone', 'citizenship', 'level', 'destination', 'degree', 'grade', 'work', 'english', 'start', 'message', 'lang', 'website', 'fit'];
 
 const send = (res, code, body) => {
   res.statusCode = code;
@@ -61,6 +61,7 @@ export default async function handler(req, res) {
 
   const f = Object.fromEntries(FIELDS.map(k => [k, oneLine(fields[k])]));
   const message = String(fields.message || '').trim().slice(0, 3000);
+  const fit = String(fields.fit || '').trim().slice(0, 3000);   // summary from the fit check, if the student came from /match/
   if (!f.name) return send(res, 400, { error: 'Please add your name.' });
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email)) return send(res, 400, { error: 'Please add a valid email.' });
 
@@ -85,9 +86,9 @@ export default async function handler(req, res) {
       from: { name: 'ScholarBridge website', address: user || 'test@example.com' },
       to: to || 'test@example.com',
       replyTo: { name: f.name, address: f.email },
-      subject: `Free check request: ${f.name} (${f.level || 'level not set'}, ${f.citizenship || 'passport not set'})`,
-      text: rows.map(([k, v]) => `${k}: ${v}`).join('\n') + '\n\nWhat they want to study, and why:\n' + (message || '-') + '\n\nDocuments attached:\n' + (docs.join('\n') || 'none') + '\n\nReply to this email to answer the student.',
-      html: `<h2 style="font-family:Arial,sans-serif">New free check request</h2><table style="font-family:Arial,sans-serif;border-collapse:collapse">${rows.map(([k, v]) => `<tr><td style="padding:4px 12px 4px 0;color:#555">${k}</td><td style="padding:4px 0"><b>${esc(v)}</b></td></tr>`).join('')}</table><p style="font-family:Arial,sans-serif"><b>What they want to study, and why</b><br>${esc(message || '-').replace(/\n/g, '<br>')}</p><p style="font-family:Arial,sans-serif"><b>Documents attached</b><br>${docs.map(esc).join('<br>') || 'none'}</p><p style="font-family:Arial,sans-serif;color:#555">Reply to this email to answer the student.</p>`,
+      subject: `${fit ? 'Free check request (from fit check)' : 'Free check request'}: ${f.name} (${f.level || 'level not set'}, ${f.citizenship || 'passport not set'})`,
+      text: rows.map(([k, v]) => `${k}: ${v}`).join('\n') + '\n\nWhat they want to study, and why:\n' + (message || '-') + (fit ? '\n\nFit check results:\n' + fit : '') + '\n\nDocuments attached:\n' + (docs.join('\n') || 'none') + '\n\nReply to this email to answer the student.',
+      html: `<h2 style="font-family:Arial,sans-serif">New free check request</h2><table style="font-family:Arial,sans-serif;border-collapse:collapse">${rows.map(([k, v]) => `<tr><td style="padding:4px 12px 4px 0;color:#555">${k}</td><td style="padding:4px 0"><b>${esc(v)}</b></td></tr>`).join('')}</table><p style="font-family:Arial,sans-serif"><b>What they want to study, and why</b><br>${esc(message || '-').replace(/\n/g, '<br>')}</p>${fit ? `<p style="font-family:Arial,sans-serif"><b>Fit check results</b><br>${esc(fit).replace(/\n/g, '<br>')}</p>` : ''}<p style="font-family:Arial,sans-serif"><b>Documents attached</b><br>${docs.map(esc).join('<br>') || 'none'}</p><p style="font-family:Arial,sans-serif;color:#555">Reply to this email to answer the student.</p>`,
       attachments: files.map(x => ({ filename: `${x.slot}-${x.filename}`, content: x.content, contentType: x.contentType }))
     });
     if (dry) console.log('DRY RUN', JSON.parse(info.message).subject, files.length, 'files');

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "items": [
   {
    "id": "cambridge-mastercard",
@@ -28,6 +28,111 @@
     ],
     "pays": "የትምህርት ክፍያ፣ ወርሃዊ የመኖሪያ ገንዘብ፣ የደርሶ መልስ በረራ እና ላፕቶፕ",
     "note": "January 6 ለአንዳንድ ትምህርቶች ብቻ ነው፤ ሌሎቹ ተዘግተዋል። የመረጣችሁትን ትምህርት የገንዘብ ድጋፍ ቀን አረጋግጡ። የIELTS ውጤት ከመምጣቱ በፊት ማመልከት ይቻላል።"
+   },
+   "match": {
+    "levels": [
+     "ms"
+    ],
+    "country": {
+     "known": [
+      "algeria",
+      "angola",
+      "benin",
+      "botswana",
+      "burkina",
+      "burundi",
+      "cabo verde",
+      "cape verde",
+      "cameroon",
+      "central african",
+      "chad",
+      "comoro",
+      "congo",
+      "côte d",
+      "cote d",
+      "ivoir",
+      "djibouti",
+      "egypt",
+      "equatorial guinea",
+      "eritrea",
+      "eswatini",
+      "swazi",
+      "ethiopia",
+      "gabon",
+      "gambia",
+      "ghana",
+      "guinea",
+      "kenya",
+      "lesotho",
+      "liberia",
+      "libya",
+      "madagascar",
+      "malawi",
+      "mali",
+      "mauritania",
+      "mauritius",
+      "morocc",
+      "mozambi",
+      "namibia",
+      "niger",
+      "nigeria",
+      "rwanda",
+      "são tomé",
+      "sao tome",
+      "senegal",
+      "seychelles",
+      "sierra leone",
+      "somali",
+      "south africa",
+      "south sudan",
+      "sudan",
+      "tanzania",
+      "togo",
+      "tunisia",
+      "uganda",
+      "zambia",
+      "zimbabwe"
+     ],
+     "not": [
+      "papua"
+     ]
+    },
+    "ask": [
+     {
+      "id": "live",
+      "en": "Do you live in an African country now?",
+      "am": "አሁን የምትኖሩት በአፍሪካ አገር ውስጥ ነው?",
+      "short": {
+       "en": "Living in Africa now",
+       "am": "አሁን በአፍሪካ መኖር"
+      }
+     },
+     {
+      "id": "climate",
+      "en": "Do you want to work on climate or sustainability after your studies?",
+      "am": "ከትምህርታችሁ በኋላ በአየር ንብረት ወይም በዘላቂነት ሥራ ላይ መሥራት ትፈልጋላችሁ?",
+      "short": {
+       "en": "Climate or sustainability goal",
+       "am": "የአየር ንብረት ወይም የዘላቂነት ግብ"
+      },
+      "fail": "check"
+     }
+    ],
+    "todo": [
+     {
+      "en": "Check that your course still takes funding applications on 6 January",
+      "am": "ኮርሳችሁ እስከ January 6 የገንዘብ ድጋፍ ማመልከቻ እንደሚቀበል አረጋግጡ"
+     }
+    ],
+    "docs": [
+     "passport",
+     "degree",
+     "transcript",
+     "cv",
+     "motivation",
+     "english",
+     "reco"
+    ]
    }
   },
   {
@@ -55,6 +160,48 @@
     ],
     "pays": "በካምብሪጅ የመማር ሙሉ ወጪ",
     "note": "January 6 ለአንዳንድ ትምህርቶች ብቻ ነው፤ ሌሎቹ ተዘግተዋል። ሁሉም ሰነዶች እና የድጋፍ ደብዳቤዎች በእንግሊዝ ሰዓት እስከ 11:59 pm መድረስ አለባቸው።"
+   },
+   "match": {
+    "levels": [
+     "ms",
+     "phd"
+    ],
+    "ask": [
+     {
+      "id": "uk",
+      "en": "Do you hold a passport from a country other than the UK?",
+      "am": "ከእንግሊዝ (UK) ውጪ የሌላ አገር ፓስፖርት አላችሁ?",
+      "short": {
+       "en": "Not a UK citizen",
+       "am": "የእንግሊዝ ዜጋ አለመሆን"
+      }
+     },
+     {
+      "id": "course",
+      "en": "Is your course a PhD, an MLitt, or a one-year full-time course at Cambridge?",
+      "am": "ኮርሳችሁ በካምብሪጅ ፒኤችዲ፣ MLitt ወይም የአንድ ዓመት የሙሉ ጊዜ ኮርስ ነው?",
+      "short": {
+       "en": "A PhD, MLitt or one-year course",
+       "am": "ፒኤችዲ፣ MLitt ወይም የአንድ ዓመት ኮርስ"
+      },
+      "fail": "check"
+     }
+    ],
+    "todo": [
+     {
+      "en": "Check that your course's deadline is 6 January; others have closed",
+      "am": "የኮርሳችሁ የመጨረሻ ቀን January 6 መሆኑን አረጋግጡ፤ ሌሎቹ ተዘግተዋል"
+     }
+    ],
+    "docs": [
+     "passport",
+     "degree",
+     "transcript",
+     "cv",
+     "motivation",
+     "english",
+     "reco"
+    ]
    }
   },
   {
@@ -84,6 +231,56 @@
     ],
     "pays": "የትምህርት ክፍያ፣ በወር 12,000 ክሮነር እና የጉዞ ድጋፍ",
     "note": "ሁለት ደረጃ አለው፦ ለዩኒቨርሲቲ እስከ January 15፣ ለስኮላርሺፑ ከFebruary 8 እስከ 24። የዩኒቨርሲቲ ማመልከቻው ክፍያ አለው።"
+   },
+   "match": {
+    "levels": [
+     "ms"
+    ],
+    "country": {
+     "known": [
+      "ethiopia"
+     ]
+    },
+    "minWorkYears": 1.5,
+    "workNote": {
+     "en": "3,000 hours is about 1.5 years of full-time work",
+     "am": "3,000 ሰዓት በግምት የ1.5 ዓመት የሙሉ ጊዜ ሥራ ነው"
+    },
+    "ask": [
+     {
+      "id": "leader",
+      "en": "Have you led people or projects, at work or in your community?",
+      "am": "በሥራ ቦታ ወይም በማኅበረሰባችሁ ውስጥ ሰዎችን ወይም ፕሮጀክቶችን መርታችኋል?",
+      "short": {
+       "en": "Leadership experience",
+       "am": "የአመራር ልምድ"
+      }
+     },
+     {
+      "id": "employers",
+      "en": "Did your work hours come from 3 employers or fewer?",
+      "am": "የሥራ ሰዓታችሁ ከ3 ወይም ከዚያ ባነሱ ቀጣሪዎች ነው?",
+      "short": {
+       "en": "Work from 3 employers at most",
+       "am": "ቢበዛ ከ3 ቀጣሪዎች የተገኘ ሥራ"
+      }
+     }
+    ],
+    "todo": [
+     {
+      "en": "Apply to a Swedish university by 15 January first",
+      "am": "መጀመሪያ እስከ January 15 ለስዊድን ዩኒቨርሲቲ አመልክቱ"
+     }
+    ],
+    "docs": [
+     "passport",
+     "degree",
+     "transcript",
+     "cv",
+     "motivation",
+     "english",
+     "work"
+    ]
    }
   },
   {
@@ -113,6 +310,37 @@
     ],
     "pays": "የትምህርት ክፍያ፣ ኢንሹራንስ እና ለ24 ወራት በወር 1,400 ዩሮ",
     "note": "18 ስኮላርሺፖች ብቻ አሉ። የማመልከቻ ክፍያ የለውም። የውጤት መለኪያ የሌለው ትራንስክሪፕት ወይም ጊዜው ያለፈበት የእንግሊዝኛ ፈተና ማመልከቻውን ውድቅ ሊያደርግ ይችላል።"
+   },
+   "match": {
+    "levels": [
+     "ms"
+    ],
+    "ask": [
+     {
+      "id": "eng",
+      "en": "Will your English test still be valid on 15 January?",
+      "am": "የእንግሊዝኛ ፈተና ውጤታችሁ እስከ January 15 ያገለግላል?",
+      "short": {
+       "en": "English test still valid",
+       "am": "የሚያገለግል የእንግሊዝኛ ፈተና"
+      },
+      "fail": "check"
+     }
+    ],
+    "todo": [
+     {
+      "en": "Add the grading scale of your degree to your transcript",
+      "am": "የዲግሪያችሁን የውጤት መለኪያ ከትራንስክሪፕቱ ጋር አያይዙ"
+     }
+    ],
+    "docs": [
+     "passport",
+     "degree",
+     "transcript",
+     "cv",
+     "motivation",
+     "english"
+    ]
    }
   },
   {
@@ -142,6 +370,103 @@
     ],
     "pays": "የትምህርት ክፍያ ብቻ",
     "note": "ሁለት ደረጃ አለው፦ ለዩኒቨርሲቲ እስከ January 15፣ ለስኮላርሺፑ ከJanuary 16 እስከ February 1። የመኖሪያ ወጪ በራሳችሁ ነው። ከአመልካቾች ወደ 2% ብቻ ያገኛሉ።"
+   },
+   "match": {
+    "levels": [
+     "ms"
+    ],
+    "country": {
+     "known": [
+      "algeria",
+      "angola",
+      "benin",
+      "botswana",
+      "burkina",
+      "burundi",
+      "cabo verde",
+      "cape verde",
+      "cameroon",
+      "central african",
+      "chad",
+      "comoro",
+      "congo",
+      "côte d",
+      "cote d",
+      "ivoir",
+      "djibouti",
+      "egypt",
+      "equatorial guinea",
+      "eritrea",
+      "eswatini",
+      "swazi",
+      "ethiopia",
+      "gabon",
+      "gambia",
+      "ghana",
+      "guinea",
+      "kenya",
+      "lesotho",
+      "liberia",
+      "libya",
+      "madagascar",
+      "malawi",
+      "mali",
+      "mauritania",
+      "mauritius",
+      "morocc",
+      "mozambi",
+      "namibia",
+      "niger",
+      "nigeria",
+      "rwanda",
+      "são tomé",
+      "sao tome",
+      "senegal",
+      "seychelles",
+      "sierra leone",
+      "somali",
+      "south africa",
+      "south sudan",
+      "sudan",
+      "tanzania",
+      "togo",
+      "tunisia",
+      "uganda",
+      "zambia",
+      "zimbabwe"
+     ],
+     "not": [
+      "papua"
+     ]
+    },
+    "ask": [
+     {
+      "id": "first",
+      "en": "Will Uppsala be your first choice in the university application?",
+      "am": "በዩኒቨርሲቲ ማመልከቻው ውስጥ ኡፕሳላ የመጀመሪያ ምርጫችሁ ይሆናል?",
+      "short": {
+       "en": "Uppsala as first choice",
+       "am": "ኡፕሳላ የመጀመሪያ ምርጫ"
+      }
+     }
+    ],
+    "todo": [
+     {
+      "en": "Apply to the university by 15 January, then for the scholarship from 16 January to 1 February",
+      "am": "እስከ January 15 ለዩኒቨርሲቲው፣ ከJanuary 16 እስከ February 1 ለስኮላርሺፑ አመልክቱ"
+     },
+     {
+      "en": "Plan how you will pay your living costs: it pays tuition only",
+      "am": "የመኖሪያ ወጪያችሁን እንዴት እንደምትሸፍኑ አቅዱ፤ የሚሸፍነው የትምህርት ክፍያ ብቻ ነው"
+     }
+    ],
+    "docs": [
+     "passport",
+     "degree",
+     "transcript",
+     "motivation",
+     "english"
+    ]
    }
   },
   {
@@ -171,6 +496,31 @@
     ],
     "pays": "የትምህርት ክፍያ፣ ወርሃዊ ክፍያ፣ የቤት ድጋፍ እና ኢንሹራንስ",
     "note": "የሚዘጋው በሀንጋሪ ሰዓት ከቀኑ 8 ሰዓት (2 pm) ነው። በኢትዮጵያ ለትምህርት ሚኒስቴርም አመልክቱ፤ የእነሱ ቀን ሊቀድም ይችላል። ወርሃዊ ክፍያው ሙሉ ወጪ አይሸፍንም።"
+   },
+   "match": {
+    "levels": [
+     "ms",
+     "phd"
+    ],
+    "country": {
+     "known": [
+      "ethiopia"
+     ]
+    },
+    "todo": [
+     {
+      "en": "Get nominated by your country's office (in Ethiopia, the Ministry of Education)",
+      "am": "በአገራችሁ ተቋም ተመረጡ (በኢትዮጵያ፣ በትምህርት ሚኒስቴር)"
+     }
+    ],
+    "docs": [
+     "passport",
+     "degree",
+     "transcript",
+     "cv",
+     "motivation",
+     "english"
+    ]
    }
   },
   {
@@ -201,6 +551,38 @@
     ],
     "pays": "ሙሉ የትምህርት ክፍያ፣ የጤና ኢንሹራንስ እና በምርምር ሥራ ላይ የሚመሠረት ወርሃዊ ክፍያ",
     "note": "በማመልከቻ ቅጹ ውስጥ የKAIST ስኮላርሺፕን ምረጡ። በኢትዮጵያ በእንግሊዝኛ የተሰጠ ዲግሪ ካጠናቀቃችሁ፣ ከዩኒቨርሲቲያችሁ ማስረጃ በማቅረብ ያለ እንግሊዝኛ ፈተና ለማመልከት መጠየቅ ትችላላችሁ።"
+   },
+   "match": {
+    "levels": [
+     "ms",
+     "phd"
+    ],
+    "ask": [
+     {
+      "id": "korean",
+      "en": "Are you a citizen of a country other than South Korea?",
+      "am": "ከደቡብ ኮሪያ ውጪ የሌላ አገር ዜጋ ናችሁ?",
+      "short": {
+       "en": "Not a Korean citizen",
+       "am": "የኮሪያ ዜጋ አለመሆን"
+      }
+     }
+    ],
+    "todo": [
+     {
+      "en": "Choose the KAIST scholarship inside the admission form; recommendation letters are due by 12 February",
+      "am": "በመግቢያ ቅጹ ውስጥ የKAIST ስኮላርሺፕን ምረጡ፤ የድጋፍ ደብዳቤዎች እስከ February 12"
+     }
+    ],
+    "docs": [
+     "passport",
+     "degree",
+     "transcript",
+     "cv",
+     "motivation",
+     "english",
+     "reco"
+    ]
    }
   },
   {
@@ -230,6 +612,23 @@
     ],
     "pays": "የትምህርት ክፍያ፣ ማደሪያ፣ ኢንሹራንስ፣ የአውሮፕላን ትኬት እና ወርሃዊ ክፍያ",
     "note": "እነዚህ የተለመዱ ዓመታዊ ቀኖች ናቸው። የ2027ን ቀን በድረ ገጻቸው አረጋግጡ።"
+   },
+   "match": {
+    "levels": [
+     "ms",
+     "phd"
+    ],
+    "maxAge": {
+     "ms": 30,
+     "phd": 35
+    },
+    "minGradePct": 75,
+    "docs": [
+     "passport",
+     "degree",
+     "transcript",
+     "motivation"
+    ]
    }
   },
   {
@@ -260,6 +659,45 @@
     ],
     "pays": "የትምህርት ክፍያ፣ የመኖሪያ ወጪ፣ የአውሮፕላን ትኬት እና ኢንሹራንስ",
     "note": "መጀመሪያ የዩኒቨርሲቲ ቅበላ ያስፈልጋል። ሁለተኛው ዙር ከMarch 29 እስከ May 21 ነው።"
+   },
+   "match": {
+    "levels": [
+     "ms"
+    ],
+    "country": {
+     "known": [
+      "ethiopia"
+     ]
+    },
+    "minWorkYears": 3,
+    "jobNow": true,
+    "ask": [
+     {
+      "id": "devwork",
+      "en": "Is your paid work related to development (for example government, health, farming, education or an NGO)?",
+      "am": "የምትሠሩት ሥራ ከልማት ጋር የተያያዘ ነው? (ለምሳሌ መንግሥት፣ ጤና፣ ግብርና፣ ትምህርት ወይም ግብረ ሰናይ ድርጅት)",
+      "short": {
+       "en": "Development work",
+       "am": "የልማት ሥራ"
+      }
+     }
+    ],
+    "todo": [
+     {
+      "en": "Win admission to a listed programme first",
+      "am": "መጀመሪያ በዝርዝሩ ውስጥ ባለ ፕሮግራም ተቀበሉ"
+     }
+    ],
+    "docs": [
+     "passport",
+     "degree",
+     "transcript",
+     "cv",
+     "motivation",
+     "work",
+     "reco",
+     "admit"
+    ]
    }
   },
   {
@@ -289,6 +727,241 @@
     ],
     "pays": "የትምህርት ክፍያ እና የመኖሪያ ወጪ በወርሃዊ ክፍያ",
     "note": "አንዳንድ ፕሮግራሞች ቀደም ብለው ይዘጋሉ፤ የእናንተን አሁኑኑ አረጋግጡ። የማመልከቻ ክፍያ የለውም፤ የሥራ ልምድም ግዴታ አይደለም።"
+   },
+   "match": {
+    "levels": [
+     "ms"
+    ],
+    "country": {
+     "known": [
+      "ethiopia"
+     ]
+    },
+    "maxAge": {
+     "ms": 35
+    },
+    "ageInclusive": true,
+    "ask": [
+     {
+      "id": "live",
+      "en": "Do you also live in your country of citizenship now?",
+      "am": "አሁን የምትኖሩት በዜግነት አገራችሁ ውስጥ ነው?",
+      "short": {
+       "en": "Living in your country now",
+       "am": "አሁን በአገራችሁ መኖር"
+      }
+     }
+    ],
+    "todo": [
+     {
+      "en": "Pick one of the 12 listed programmes and check its own deadline",
+      "am": "ከ12ቱ ፕሮግራሞች አንዱን ምረጡ፤ የራሱን የመጨረሻ ቀን አረጋግጡ"
+     }
+    ],
+    "docs": [
+     "passport",
+     "degree",
+     "transcript",
+     "cv",
+     "motivation",
+     "english"
+    ]
+   }
+  },
+  {
+   "id": "taiwan-icdf",
+   "closes": "2027-03-15",
+   "opens": "2026-12-01",
+   "url": "https://www.icdf.org.tw/wSite/np?ctNode=31561&mp=2",
+   "en": {
+    "name": "TaiwanICDF Scholarship",
+    "place": "Taiwan",
+    "level": "Master's and PhD",
+    "who": [
+     "Citizens of 52 countries, Ethiopia included",
+     "One of 35 listed English-taught programmes",
+     "No age limit; your degree certificate by 31 July 2027"
+    ],
+    "pays": "Tuition, housing, flights, insurance, books and NT$18,000 a month (master's) or NT$20,000 (PhD)",
+    "note": "Two applications: the TaiwanICDF form by 15 March, and the university, whose own deadline can be earlier (from 25 February)."
+   },
+   "am": {
+    "name": "የታይዋን አይሲዲኤፍ ስኮላርሺፕ",
+    "place": "ታይዋን",
+    "level": "ማስተርስ እና ፒኤችዲ",
+    "who": [
+     "ኢትዮጵያን ጨምሮ የ52 አገሮች ዜጎች",
+     "ከተዘረዘሩት 35 በእንግሊዝኛ የሚሰጡ ፕሮግራሞች አንዱ",
+     "የዕድሜ ገደብ የለም፤ የዲግሪ ሰርተፊኬት እስከ July 31, 2027"
+    ],
+    "pays": "የትምህርት ክፍያ፣ መኖሪያ፣ የበረራ ትኬት፣ ኢንሹራንስ፣ መጻሕፍት እና በወር NT$18,000 (ማስተርስ) ወይም NT$20,000 (ፒኤችዲ)",
+    "note": "ሁለት ማመልከቻ አለው፦ የTaiwanICDF ቅጽ እስከ March 15፣ እና ለዩኒቨርሲቲው፤ የዩኒቨርሲቲው ቀን ሊቀድም ይችላል (ከFebruary 25 ጀምሮ)።"
+   },
+   "match": {
+    "levels": [
+     "ms",
+     "phd"
+    ],
+    "country": {
+     "known": [
+      "belize",
+      "guatemala",
+      "mexic",
+      "haiti",
+      "kitts",
+      "lucia",
+      "vincent",
+      "argentin",
+      "bolivia",
+      "brazil",
+      "colombia",
+      "ecuador",
+      "paraguay",
+      "peru",
+      "uruguay",
+      "albania",
+      "bosnia",
+      "hungar",
+      "kosov",
+      "latvia",
+      "montenegr",
+      "macedonia",
+      "poland",
+      "polish",
+      "serbia",
+      "côte d",
+      "cote d",
+      "ivoir",
+      "djibouti",
+      "eswatini",
+      "swazi",
+      "ethiopia",
+      "kenya",
+      "senegal",
+      "south africa",
+      "somaliland",
+      "tanzania",
+      "uganda",
+      "fiji",
+      "india",
+      "indonesia",
+      "lao",
+      "malaysia",
+      "marshall",
+      "myanmar",
+      "burm",
+      "palau",
+      "philippin",
+      "filipin",
+      "sri lanka",
+      "thai",
+      "timor",
+      "tuvalu",
+      "vietnam",
+      "viet nam",
+      "jordan",
+      "mongolia",
+      "russia",
+      "türkiye",
+      "turkey",
+      "turkish"
+     ]
+    },
+    "ask": [
+     {
+      "id": "diploma",
+      "en": "Will you have your degree certificate by 31 July 2027?",
+      "am": "የዲግሪ ሰርተፊኬታችሁ እስከ July 31, 2027 ይደርሳል?",
+      "short": {
+       "en": "Degree certificate by 31 July 2027",
+       "am": "የዲግሪ ሰርተፊኬት እስከ July 31, 2027"
+      }
+     },
+     {
+      "id": "pp24",
+      "en": "Is your passport valid for at least 24 more months?",
+      "am": "ፓስፖርታችሁ ቢያንስ ለተጨማሪ 24 ወራት ያገለግላል?",
+      "short": {
+       "en": "Passport valid for 24 months",
+       "am": "ለ24 ወራት የሚያገለግል ፓስፖርት"
+      },
+      "fail": "check"
+     }
+    ],
+    "todo": [
+     {
+      "en": "Pick one of the 35 listed programmes and apply to that university too",
+      "am": "ከ35ቱ ፕሮግራሞች አንዱን ምረጡ፤ ለዚያ ዩኒቨርሲቲም አመልክቱ"
+     }
+    ],
+    "docs": [
+     "passport",
+     "degree",
+     "transcript",
+     "motivation",
+     "english"
+    ]
+   }
+  },
+  {
+   "id": "erasmus-mundus",
+   "closes": "2027-01-15",
+   "expected": true,
+   "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+   "en": {
+    "name": "Erasmus Mundus Joint Master's",
+    "place": "Europe, 2 or more countries",
+    "level": "Master's",
+    "who": [
+     "Students from any country",
+     "A bachelor's degree before the master's starts",
+     "Apply to each programme directly"
+    ],
+    "pays": "Full scholarships for the best students: fees, travel, visa and a living allowance",
+    "note": "Each programme sets its own date, usually between October and January, and many close in mid-January. Not every programme offers scholarships. Use the official catalogue."
+   },
+   "am": {
+    "name": "ኢራስመስ ሙንደስ የጋራ ማስተርስ",
+    "place": "አውሮፓ፣ 2 ወይም ከዚያ በላይ አገሮች",
+    "level": "ማስተርስ",
+    "who": [
+     "ከየትኛውም አገር የመጡ ተማሪዎች",
+     "ማስተርሱ ከመጀመሩ በፊት የመጀመሪያ ዲግሪ",
+     "ለእያንዳንዱ ፕሮግራም በቀጥታ ማመልከት"
+    ],
+    "pays": "ለምርጥ ተማሪዎች ሙሉ ስኮላርሺፕ፦ የትምህርት ክፍያ፣ ጉዞ፣ ቪዛ እና የመኖሪያ ወጪ",
+    "note": "እያንዳንዱ ፕሮግራም የራሱ ቀን አለው፤ ብዙውን ጊዜ ከOctober እስከ January፣ ብዙዎቹም በJanuary አጋማሽ ይዘጋሉ። ሁሉም ፕሮግራሞች ስኮላርሺፕ አይሰጡም። ይፋዊውን ካታሎግ ተጠቀሙ።"
+   },
+   "match": {
+    "levels": [
+     "ms"
+    ],
+    "ask": [
+     {
+      "id": "bach",
+      "en": "Will you finish your bachelor's degree before September 2027?",
+      "am": "የመጀመሪያ ዲግሪያችሁን ከSeptember 2027 በፊት ትጨርሳላችሁ?",
+      "short": {
+       "en": "Bachelor's degree before the start",
+       "am": "ከመጀመሩ በፊት የመጀመሪያ ዲግሪ"
+      }
+     }
+    ],
+    "todo": [
+     {
+      "en": "Choose programmes in the official catalogue, and check each one's scholarship deadline",
+      "am": "በይፋዊው ካታሎግ ውስጥ ፕሮግራሞችን ምረጡ፤ የእያንዳንዱን የስኮላርሺፕ ቀን አረጋግጡ"
+     }
+    ],
+    "docs": [
+     "passport",
+     "degree",
+     "transcript",
+     "cv",
+     "motivation",
+     "english",
+     "reco"
+    ]
    }
   }
  ]

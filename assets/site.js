@@ -124,6 +124,13 @@ const AM=[
 ['Sorry, that didn’t go through. ','ይቅርታ፣ አልተላከም። '],
 ['Your files are too large. Please keep them under 4 MB in total, or email the rest to us.','ፋይሎችዎ በጣም ትልቅ ናቸው። እባክዎ በአጠቃላይ ከ4 MB በታች ያድርጉ፣ ወይም ቀሪውን በኢሜይል ይላኩልን።'],
 ['ScholarBridge by Dr. Fitsum Teshome · Honest scholarship coaching','ScholarBridge በዶ/ር ፍጹም ተሾመ · ታማኝ የስኮላርሺፕ ምክር'],
+['Fit check','የተስማሚነት ፍተሻ'],
+['The fit check runs in your browser. Your answers are not sent or saved, unless you choose to send them with a free check.','የተስማሚነት ፍተሻው በአሳሽዎ ውስጥ ይሠራል። ከነጻ ግምገማ ጋር ለመላክ ካልመረጡ በስተቀር መልሶችዎ አይላኩም፣ አይቀመጡምም።'],
+['Check your fit','ተስማሚነትዎን ይፈትሹ'],
+['Two minutes: which open scholarships fit you, and which documents to prepare.','በሁለት ደቂቃ፦ የትኞቹ ክፍት ስኮላርሺፖች እንደሚስማሙዎት እና የትኞቹን ሰነዶች ማዘጋጀት እንዳለብዎት።'],
+['Start the fit check','ፍተሻውን ይጀምሩ'],
+['Your fit check results will be sent with this form, so we can start from them.','የተስማሚነት ፍተሻ ውጤትዎ ከዚህ ቅጽ ጋር ይላካል፤ ከዚያ እንጀምራለን።'],
+['Don’t send them','አትላኩት'],
 ];
 const AMD=new Map(AM);
 {const go={'#opportunities':'/scholarships/','#services':'/services/','#about':'/about/','#submit':'/free-check/','#privacy':'/privacy/'}[location.hash];
@@ -163,6 +170,17 @@ if($('f')){
  for(const g of ['region','level'])$(g).addEventListener('click',e=>{const b=e.target.closest('button');if(b)choose(g,b.dataset.k)});
  const r=new URLSearchParams(location.search).get('region');if(REG[r])choose('region',r);
 }
+// results from the fit check (/match/), kept in this tab only until the form is sent
+let FIT=null;try{FIT=JSON.parse(sessionStorage.getItem('sb-fit')||'null')}catch(_){}
+if(FIT&&$('f')){
+ if(LEV[FIT.level])choose('level',FIT.level);
+ for(const k of ['citizenship','grade','work'])if(FIT[k]&&!$(k).value)$(k).value=FIT[k];
+ const n=document.createElement('div');n.className='fitnote';n.id='fitnote';
+ const a='Your fit check results will be sent with this form, so we can start from them.',b='Don’t send them';
+ n.innerHTML=`<span data-en="${esc(a)}">${esc(t(a))}</span><button type="button" data-en="${esc(b)}">${esc(t(b))}</button>`;
+ n.querySelector('button').addEventListener('click',()=>{FIT=null;try{sessionStorage.removeItem('sb-fit')}catch(_){}n.remove()});
+ $('f').prepend(n);
+}
 const dest=document.querySelector('.dest');
 if(dest)dest.addEventListener('click',e=>{const b=e.target.closest('button');if(b)location.href='/free-check/?region='+b.dataset.k});
 const nav=$('nav'),sub=document.body.classList.contains('sub');const onScroll=()=>nav.classList.toggle('solid',sub||scrollY>40);addEventListener('scroll',onScroll,{passive:true});onScroll();
@@ -195,11 +213,13 @@ if($('f'))$('f').addEventListener('submit',async e=>{
  for(const k of ['citizenship','degree','grade','work','english','start'])fd.append(k,$(k).value.trim());
  fd.append('website',$('website').value);
  fd.append('lang',LANG==='am'?'Amharic':'English');
+ if(FIT&&FIT.summary)fd.append('fit',FIT.summary);
  for(const [k,f] of files)fd.append(k,f,f.name);
  $('send').disabled=true;say(t('Sending…'));
  try{
   const r=await fetch(ENDPOINT,{method:'POST',body:fd,headers:{Accept:'application/json'}});
   if(!r.ok){let m='';try{m=(await r.json()).error}catch(_){};throw new Error(m||'Please try again.')}
+  if(FIT){FIT=null;try{sessionStorage.removeItem('sb-fit')}catch(_){};if($('fitnote'))$('fitnote').remove()}
   for(const k in picked)delete picked[k];$('f').reset();choose('region','any');choose('level','ms');slots();
   say(t('We received it. You will hear from us within 3 days.'),'ok');
   confetti();

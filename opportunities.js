@@ -35,7 +35,7 @@
       m.append(el('h3', '', v.name), el('p', '', v.place + ' · ' + v.level), el('p', 'o-l', t.who));
       const u = el('ul'); v.who.forEach(i => u.append(el('li', '', i))); m.append(u, el('p', 'o-l', t.pays), el('p', '', v.pays), el('p', '', v.note));
       if (/^https:\/\//.test(x.url)) { const o = el('a', 'o-p', t.off); o.href = x.url; o.target = '_blank'; o.rel = 'noopener'; a.append(o); }
-      const q = el('a', 'o-q', t.ask); q.href = '#submit'; a.append(q); r.append(d, m, a); w.append(r);
+      const q = el('a', 'o-q', t.ask); q.href = '/match/?s=' + encodeURIComponent(x.id); a.append(q); r.append(d, m, a); w.append(r);
     }
     w.append(el('p', 'o-f', t.upd + ': ' + day(data.updated) + '. ' + t.warn)); box.replaceChildren(w);
   };

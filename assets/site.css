@@ -163,11 +163,13 @@ details.menu .drop a:hover,details.menu .drop a[aria-current=page]{background:#f
 @media(max-width:900px){.navlinks{display:none}details.menu{display:block}}
 body.sub main{padding-top:68px;min-height:calc(100vh - 150px)}
 body.sub .band:first-child{padding-top:clamp(48px,6vw,88px)}
-.explore{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:44px}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:44px}
 .explore a{display:flex;flex-direction:column;gap:10px;padding:28px;border-radius:24px;background:var(--card);border:1.5px solid var(--line);color:var(--ink);text-decoration:none;transition:transform .2s,border-color .2s}
 .explore a:hover{transform:translateY(-4px);border-color:var(--coral)}
 .explore p{color:var(--soft)}
 .explore .more{margin-top:auto;padding-top:8px;color:var(--coralink);font-weight:600}
-@media(max-width:820px){.explore{grid-template-columns:1fr}}
+@media(max-width:560px){.explore{grid-template-columns:1fr}}
 .cta{text-align:center;margin-top:40px}
 footer nav.fl{position:static;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;padding:0;margin:8px 0;background:none}
+.fitnote{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--sea);border-radius:16px;padding:12px 16px;font-size:15px}
+.fitnote button{border:1.5px solid var(--line);background:none;color:inherit;border-radius:999px;min-height:40px;padding:0 14px;font:600 14px Inter,'Noto Sans Ethiopic',Arial,sans-serif;cursor:pointer}
